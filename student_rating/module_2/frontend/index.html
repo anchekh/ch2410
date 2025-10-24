@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студенческий рейтинг - IT-ПР-21</title>
+</head>
+<style>
+    * {
+        font-family: monospace;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>СТУДЕНЧЕСКИЙ РЕЙТИНГ</h1>
+            <p>Группа: IT-ПР-21 | Осень 2025</p>
+        </div>
+        
+        <div class="filters">
+            <select id="groupFilter">
+                <option value="all">Все группы</option>
+                <option value="IT-ПР-21">IT-ПР-21</option>
+                <option value="IT-ПР-22">IT-ПР-22</option>
+                <option value="IT-ПР-23">IT-ПР-23</option>
+            </select>
+            <button>Применить</button>
+        </div>
+
+        <div class="activities">
+            <h3>ПОСЛЕДНИЕ АКТИВНОСТИ</h3>
+            <div class="activity-item">
+                <span>01.01.25</span> - Защита проекта <span>+50 баллов</span>
+            </div>
+            <div class="activity-item">
+                <span>01.01.25</span> - Лабораторная работа <span>+10 баллов</span>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <h3>ОБЩИЙ РЕЙТИНГ</h3>
+                <div class="value">450</div>
+            </div>
+            <div class="stat-card">
+                <h3>МЕСТО В ГРУППЕ</h3>
+                <div class="value">1/25</div>
+            </div>
+            <div class="stat-card">
+                <h3>АКТИВНОСТИ</h3>
+                <div class="value">18</div>
+            </div>
+            <div class="stat-card">
+                <h3>БАЛЛЫ ЗА МЕСЯЦ</h3>
+                <div class="value">+150</div>
+            </div>
+        </div>
+        
+        <table class="rating-table">
+            <thead>
+                <tr>
+                    <th>МЕСТО</th>
+                    <th>СТУДЕНТ</th>
+                    <th>ГРУППА</th>
+                    <th>БАЛЛЫ</th>
+                    <th>АКТИВНОСТИ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="position-1">
+                    <td>1</td>
+                    <td>Имя1 Фамилия1</td>
+                    <td>IT-ПР-21</td>
+                    <td>450</td>
+                    <td>18</td>
+                </tr>
+                <tr class="position-2">
+                    <td>2</td>
+                    <td>Имя2 Фамилия2</td>
+                    <td>IT-ПР-21</td>
+                    <td>380</td>
+                    <td>15</td>
+                </tr>
+                <tr class="position-3">
+                    <td>3</td>
+                    <td>Имя3 Фамилия3</td>
+                    <td>IT-ПР-21</td>
+                    <td>350</td>
+                    <td>14</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Имя4 Фамилия4</td>
+                    <td>IT-ПР-22</td>
+                    <td>320</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Имя5 Фамилия5</td>
+                    <td>IT-ПР-22</td>
+                    <td>300</td>
+                    <td>11</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

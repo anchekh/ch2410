@@ -1,0 +1,59 @@
+{
+  "student_dashboard": {
+    "header": {
+      "user_info": "Имя1 Фамилия1 | IT-ПР-21",
+      "quick_stats": ["Общий рейтинг: 450", "Место в группе: 1", "Место на курсе: 3"]
+    },
+    "sections": [
+      {
+        "type": "stats_cards",
+        "cards": [
+          {"title": "Общий балл", "value": "450"},
+          {"title": "Место в группе", "value": "1/25"},
+          {"title": "Активности", "value": "18"},
+          {"title": "Категории", "value": "3"}
+        ]
+      },
+      {
+        "type": "progress_chart",
+        "title": "Динамика рейтинга",
+        "data": {
+          "labels": ["Янв", "Фев", "Мар", "Апр", "Май", "Июн"],
+          "datasets": [{"data": [50, 120, 200, 280, 380, 450]}]
+        }
+      },
+      {
+        "type": "category_breakdown", 
+        "title": "Распределение по категориям",
+        "data": {
+          "labels": ["Учебные достижения", "Проекты", "Мероприятия"],
+          "datasets": [{"data": [180, 140, 130]}]
+        }
+      },
+      {
+        "type": "recent_activities",
+        "title": "Последние активности",
+        "items": [
+          {
+            "date": "2025-01-01",
+            "activity": "Победа в хакатоне",
+            "points": "+100",
+            "category": "event"
+          },
+          {
+            "date": "2025-01-01",
+            "activity": "Защита проекта", 
+            "points": "+50",
+            "category": "academic"
+          },
+          {
+            "date": "2025-01-01",
+            "activity": "Завершение личного проекта",
+            "points": "+40", 
+            "category": "project"
+          }
+        ]
+      }
+    ]
+  }
+}

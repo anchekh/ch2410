@@ -1,0 +1,11 @@
+Aрхитектура системы
+
+Компоненты:
+- Frontend: веб-интерфейс
+- Backend: Python приложение  
+- Database: PostgreSQL
+- Import: CSV обработчик
+
+Паттерны:
+- Repository для работы с БД
+- Service для бизнес-логики
